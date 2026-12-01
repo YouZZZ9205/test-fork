@@ -28,4 +28,4 @@ flowchart LR
 
 ---
 
-[← 前へ: 5. プルリクエスト](05-pull-request.md) | [目次に戻る](../README.md) | [おまけ](omake.md)
+[← 前へ: 5. プルリクエスト](05-pull-request.md) | [おまけ](omake.md) | [目次に戻る](../README.md)
